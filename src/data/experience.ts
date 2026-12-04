@@ -11,7 +11,7 @@ export const experienceData: Experience[] = [
       "REST API integration and backend workflows.",
       "Webhook and WhatsApp integrations for seamless communication.",
       "Product catalogue and partner dashboard features.",
-      "Manual testing, debugging, and cross-functional collaboration."
+      "Manual testing, debugging"
     ]
   },
   {

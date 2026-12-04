@@ -32,7 +32,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
       "Frontend Development",
       "Backend APIs",
       "Dashboard UI",
-      "Workflow Automation",
       "REST APIs"
     ],
     keyContributions: [
@@ -64,8 +63,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
           "A centralized dashboard for admins to oversee partner requests, review orders, and manage daily business operations."
       }
     ],
-    confidentialNotice:
-      "This is a confidential company project developed at IZZKI Tech Solution Pvt. Ltd. Source code, database architecture, and private business data are protected under Non-Disclosure Agreements (NDA)."
   },
 
   "izzki-crm": {
@@ -79,7 +76,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
       "IZZKI CRM is a multi-tenant business platform designed to handle daily business operations in one place. Different companies (tenants) get their own secure logins and private workspaces. Admins can turn specific modules (Leads, Deals, Estimates, Orders, Vendors, WhatsApp) on or off for any tenant using backend endpoints. The system converts qualified leads directly into deals, and approved estimates directly into orders.",
     technologies: [
       "Multi-Tenant System",
-      "Module Control",
       "REST APIs",
       "Lead to Deals",
       "Estimates & Invoicing",
@@ -90,8 +86,8 @@ export const projectDetailsData: Record<string, DetailedProject> = {
     keyContributions: [
       "Built a multi-tenant setup where each client company has its own secure login and private workspace.",
       "Implemented API endpoints to easily turn modules on or off for different tenants based on their plan.",
-      "Created the Leads & Deals pipeline: tracked customer inquiries, managed discussions, and converted leads into active deals.",
-      "Built the Estimates-to-Orders flow: generated price estimates and automatically converted approved estimates into orders.",
+      "Created the Leads & Deals pipeline: tracked customer inquiries, and converted leads into active deals.",
+      "Built the Estimates-to-Orders flow : Converted approved estimates into orders.",
       "Developed a visual Kanban order board to track orders from creation to vendor assignment and completion.",
       "Integrated WhatsApp messaging for direct client communication and bulk announcements."
     ],
@@ -127,8 +123,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
           "Send direct 1-on-1 messages to customers and run broadcast campaigns for promotions and updates."
       }
     ],
-    confidentialNotice:
-      "This is a proprietary enterprise SaaS platform developed at IZZKI Tech Solution Pvt. Ltd. Multi-tenant database schemas, API architecture, and client production instances are strictly confidential and protected under Non-Disclosure Agreements (NDA)."
   },
 
   "teesha-crm-microservices": {
@@ -142,19 +136,16 @@ export const projectDetailsData: Record<string, DetailedProject> = {
       "Teesha Microservices is a retail jewellery CRM created to streamline sales and order handling. It tracks customer leads from first contact to store visits, calculates custom price estimates based on gold and diamond values, and tracks orders through a visual Kanban pipeline until delivery.",
     technologies: [
       "Microservices",
-      "CRM Architecture",
       "REST APIs",
       "Lead to Customer Flow",
-      "Price Estimator",
       "Kanban Order Board",
-      "WhatsApp Alerts"
+      "WhatsApp"
     ],
     keyContributions: [
-      "Built lead capture to track customer journeys from first contact to store visits.",
       "Created automatic lead-to-customer conversion when a customer confirms an order.",
       "Developed dynamic estimate and billing calculations based on gold weight and diamond rates.",
       "Constructed visual Kanban order tracking from order creation through vendor consignment to delivery.",
-      "Added WhatsApp messaging to send automated estimates, reminders, and repair updates to customers."
+      "Added WhatsApp messaging to send automated estimates, and repair updates to customers."
     ],
     featuresDeveloped: [
       {
@@ -175,11 +166,9 @@ export const projectDetailsData: Record<string, DetailedProject> = {
       {
         title: "Customer Reminders & WhatsApp Alerts",
         description:
-          "Sends automated WhatsApp notifications for follow-ups, pending repairs, and special occasions like birthdays and anniversaries."
+          "Sends automated WhatsApp notifications for follow-ups, pending repairs"
       }
     ],
-    confidentialNotice:
-      "This is a confidential enterprise microservices project developed at IZZKI Tech Solution Pvt. Ltd. System endpoints, internal database structures, and client transaction records are strictly proprietary."
   },
 
   // ================= PERSONAL PROJECTS =================

@@ -12,7 +12,7 @@ export const aboutData = {
   headline: 'Software Engineer & Data Analytics Specialist',
   paragraphs: [
     'Software Engineer Trainee at IZZKI Tech Solution and B.E. Computer Science Engineering student (2026 Batch, SSGMCE Shegaon). Specialized in building responsive frontend dashboards, scalable REST APIs, and automated business workflows.',
-    'Hands-on experience in full-stack web applications, WhatsApp webhook integrations, and manual testing. Experienced in Python-based Data Analytics, data cleaning, and creating interactive visualization dashboards.',
+    'Basic Hands-on experience in full-stack web applications, WhatsApp webhook integrations, and manual testing. Experienced in Python-based Data Analytics, data cleaning, and creating interactive visualization dashboards.',
     'Technical Mentor & Alumni Speaker at Wadhwani Foundation, dedicated to practical engineering and problem-solving — actively seeking opportunities in Software Engineering and Data Analytics.'
   ],
   stats: [

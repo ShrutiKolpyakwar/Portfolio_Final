@@ -71,7 +71,7 @@ export function About() {
           <p>
             My practical experience includes implementing partner onboarding workflows, integrating{' '}
             <strong className="text-slate-100 font-semibold">WhatsApp webhooks & CRM solutions</strong>, and ensuring application quality with{' '}
-            <strong className="text-mint-400 font-semibold">Manual testing</strong>. In addition, I have hands-on experience in{' '}
+            <strong className="text-mint-400 font-semibold">Manual testing</strong>. In addition, I have Basic hands-on experience in{' '}
             <strong className="text-cyan-400 font-semibold">Data Analytics with Python</strong> and generating interactive visual insights.
           </p>
 
