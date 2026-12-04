@@ -169,54 +169,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
   },
 
   // ================= PERSONAL PROJECTS =================
-  "social-pulse": {
-    id: "social-pulse",
-    title: "Social Pulse Analyzer",
-    subtitle: "Social Media Sentiment Analysis & Trend Visualization Dashboard",
-    category: "Data Analytics & Python",
-    role: "Developer & Data Analyst",
-    company: "Personal Project",
-    overview:
-      "Social Pulse Analyzer is a data analytics platform designed to analyze public sentiment and trending topics from online discussions. It cleans raw social media text, performs sentiment classification, and visualizes positive, negative, and neutral sentiment trends through an interactive dashboard.",
-    technologies: [
-      "Python",
-      "Streamlit",
-      "FastAPI",
-      "Data Analysis",
-      "NLP",
-      "Data Visualization"
-    ],
-    keyContributions: [
-      "Extracted, cleaned, and processed a large dataset of over 10,000+ tweets.",
-      "Built natural language text processing and sentiment classification pipelines in Python.",
-      "Developed an interactive dashboard in Streamlit connected to FastAPI backend services.",
-      "Created visual analytics for sentiment distributions, hashtag trends, and topic engagement."
-    ],
-    featuresDeveloped: [
-      {
-        title: "Sentiment Classification & Breakdown",
-        description:
-          "Categorizes social media posts into positive, negative, and neutral sentiments with percentage breakdowns and charts."
-      },
-      {
-        title: "High-Volume Data Processing",
-        description:
-          "Cleans, filters, and analyzes 10K+ tweets efficiently to uncover user sentiment patterns."
-      },
-      {
-        title: "Interactive Streamlit Dashboard",
-        description:
-          "Visual charts and topic search controls allow users to filter discussions by keyword, sentiment type, and volume."
-      },
-      {
-        title: "FastAPI Data Endpoints",
-        description:
-          "Lightweight API backend that serves pre-computed sentiment metrics and trend statistics quickly to the dashboard."
-      }
-    ],
-    github: "https://github.com/ShrutiKolpyakwar/Social-Pulse-Analyzer"
-  },
-
   "placement-analytics": {
     id: "placement-analytics",
     title: "Student Placement Analytics Dashboard",

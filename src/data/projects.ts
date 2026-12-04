@@ -33,18 +33,7 @@ export const projectsData: Project[] = [
     category: "Full-Stack"
   },
 
-  // --- Row 2: Personal Projects & Data Analytics (Social Pulse, Placement Analytics, Productivity Dashboard) ---
-  {
-    id: "social-pulse",
-    title: "Social Pulse Analyzer",
-    context: "A data analytics tool to visualize social media sentiment and trends from online discussions.",
-    contribution: "Analyzed and visualized over 10K+ tweets with sentiment classification and trend charts.",
-    implementation: "Utilized Python, Streamlit, and FastAPI to process data and build an interactive visualization dashboard.",
-    tags: ["Python", "Streamlit", "FastAPI", "Data Analysis", "NLP"],
-    outcome: "Successfully processed and visualized a large dataset (10K+ tweets) for sentiment insights.",
-    category: "Data Analytics",
-    github: "https://github.com/ShrutiKolpyakwar/Social-Pulse-Analyzer"
-  },
+  // --- Row 2: Personal Projects & Data Analytics (Placement Analytics, Productivity Dashboard) ---
   {
     id: "placement-analytics",
     title: "Student Placement Analytics Dashboard",
@@ -89,6 +78,22 @@ export const projectsData: Project[] = [
     tags: ["Figma", "UI/UX", "Mobile App", "Wireframing", "Travel UI"],
     outcome: "Delivered a clean, intuitive, and visually engaging mobile travel exploration experience.",
     image: "/images/projects/Frame 62.png",
+    category: "UI/UX Design"
+  },
+  {
+    id: "learn-build-grow-ui",
+    title: "Learn Smarter – Learning & Career Growth Platform UI/UX",
+    context: "An interactive learning platform UI designed to help users learn skills, track progress, follow career roadmaps, and manage projects.",
+    contribution: "Designed 4–5 connected screens including the landing dashboard preview, progress overview, skills, key features, roadmap, login, and sign-up flows with interactive Figma prototype animations.",
+    implementation: "Built in Figma using component prototyping, smart animate transitions, modern gradients, and clean multi-screen navigation.",
+    tags: ["Figma", "UI/UX", "Prototyping", "Animation", "Landing Page"],
+    outcome: "Delivered an engaging, animated multi-screen learning and career-path prototype in Figma.",
+    image: "/images/projects/landing_page_1.png",
+    images: [
+      "/images/projects/landing_page_1.png",
+      "/images/projects/key_feature.png",
+      "/images/projects/sign_login.png"
+    ],
     category: "UI/UX Design"
   }
 ];

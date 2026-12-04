@@ -7,6 +7,7 @@ export interface Project {
   tags: string[];
   outcome: string;
   image?: string;
+  images?: string[];
   github?: string;
   live?: string;
   category: 'Full-Stack' | 'Frontend' | 'Integrations' | 'Data Analytics' | 'UI/UX Design' | 'Other';
