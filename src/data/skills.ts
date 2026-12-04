@@ -14,8 +14,7 @@ export const skillsData: SkillCategory[] = [
     title: "Backend",
     skills: [
       { name: "Node.js" },
-      { name: "REST APIs" },
-      { name: "Django" }
+      { name: "REST APIs" }
     ]
   },
   {
@@ -40,8 +39,7 @@ export const skillsData: SkillCategory[] = [
       { name: "NumPy" },
       { name: "Matplotlib" },
       { name: "Excel" },
-      { name: "Data Cleaning" },
-      { name: "Scikit-learn" }
+      { name: "Data Cleaning" }
     ]
   },
   {
