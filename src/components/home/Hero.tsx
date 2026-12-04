@@ -120,7 +120,7 @@ export function Hero() {
             <a href="#projects" className="btn-primary px-8 py-4 text-base sm:text-lg rounded-xl group shadow-lg shadow-mint-400/20">
               View Projects <ArrowRight size={20} className="ml-2 transition-transform duration-300 group-hover:translate-x-1" />
             </a>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-secondary px-8 py-4 text-base sm:text-lg rounded-xl">
+            <a href="/Certificates/Software_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="btn-secondary px-8 py-4 text-base sm:text-lg rounded-xl">
               Download Resume
             </a>
           </div>

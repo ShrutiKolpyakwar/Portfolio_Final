@@ -89,7 +89,7 @@ export function Navbar() {
           </nav>
 
           {/* Resume Button */}
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="hidden lg:flex btn-primary py-2.5 px-6 text-sm items-center gap-2 animate-breathe">
+          <a href="/Certificates/Software_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="hidden lg:flex btn-primary py-2.5 px-6 text-sm items-center gap-2 animate-breathe">
             Resume
           </a>
 
@@ -117,7 +117,7 @@ export function Navbar() {
               {link.name}
             </a>
           ))}
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-primary w-full text-center py-3 mt-4">
+          <a href="/Certificates/Software_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="btn-primary w-full text-center py-3 mt-4">
             Download Resume
           </a>
         </div>

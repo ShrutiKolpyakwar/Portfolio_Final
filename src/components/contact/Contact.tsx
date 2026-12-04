@@ -98,7 +98,7 @@ export function Contact() {
             </div>
           </a>
 
-          <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="glass-card p-8 flex flex-col items-center justify-center text-center gap-4 hover:border-mint-400/50 hover:shadow-[0_0_20px_rgba(100,230,180,0.15)] hover:-translate-y-1 transition-all group">
+          <a href="/Certificates/Software_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="glass-card p-8 flex flex-col items-center justify-center text-center gap-4 hover:border-mint-400/50 hover:shadow-[0_0_20px_rgba(100,230,180,0.15)] hover:-translate-y-1 transition-all group">
             <div className="p-4 bg-navy-800 rounded-full text-slate-400 group-hover:text-mint-400 group-hover:bg-mint-400/10 transition-colors">
               <FileText size={32} />
             </div>
