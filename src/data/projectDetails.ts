@@ -4,7 +4,7 @@ export interface DetailedProject {
   subtitle: string;
   category: string;
   role: string;
-  company: string;
+  company?: string;
   overview: string;
   technologies: string[];
   keyContributions: string[];
@@ -25,7 +25,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
     subtitle: "Partner Onboarding & Product Management Dashboard",
     category: "Full-Stack Development",
     role: "Software Engineer Trainee",
-    company: "IZZKI Tech Solution Pvt. Ltd.",
     overview:
       "Teesha Diamond Preneur is a web platform built to manage partner registrations and product catalogues. It gives admins and partners clear dashboards to verify KYC documents, add and manage jewellery products, and handle customized customer orders smoothly.",
     technologies: [
@@ -71,7 +70,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
     subtitle: "Multi-Tenant Business CRM with Leads, Orders & Module Control",
     category: "Full-Stack & Multi-Tenant Architecture",
     role: "Software Engineer Trainee",
-    company: "IZZKI Tech Solution Pvt. Ltd.",
     overview:
       "IZZKI CRM is a multi-tenant business platform designed to handle daily business operations in one place. Different companies (tenants) get their own secure logins and private workspaces. Admins can turn specific modules (Leads, Deals, Estimates, Orders, Vendors, WhatsApp) on or off for any tenant using backend endpoints. The system converts qualified leads directly into deals, and approved estimates directly into orders.",
     technologies: [
@@ -131,7 +129,6 @@ export const projectDetailsData: Record<string, DetailedProject> = {
     subtitle: "Jewellery Retail CRM for Leads, Custom Estimates & Order Tracking",
     category: "Full-Stack Development",
     role: "Software Engineer Trainee",
-    company: "IZZKI Tech Solution Pvt. Ltd.",
     overview:
       "Teesha Microservices is a retail jewellery CRM created to streamline sales and order handling. It tracks customer leads from first contact to store visits, calculates custom price estimates based on gold and diamond values, and tracks orders through a visual Kanban pipeline until delivery.",
     technologies: [

@@ -121,10 +121,12 @@ export function ProjectDetail({ projectId, onBack }: ProjectDetailProps) {
               <span className="text-slate-400">Role:</span>
               <span className="font-medium text-slate-100">{project.role}</span>
             </div>
-            <div className="flex items-center gap-2 text-slate-300">
-              <span className="text-slate-400">Organization / Type:</span>
-              <span className="font-medium text-slate-100">{project.company}</span>
-            </div>
+            {project.company && (
+              <div className="flex items-center gap-2 text-slate-300">
+                <span className="text-slate-400">Organization / Type:</span>
+                <span className="font-medium text-slate-100">{project.company}</span>
+              </div>
+            )}
           </div>
         </header>
 
